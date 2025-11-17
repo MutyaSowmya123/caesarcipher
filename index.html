@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guess the Caesar Cipher Shift</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+        <h1>Guess the Caesar Cipher Shift</h1>
+        <form id="wordForm">
+            <label for="word">Enter a word: </label>
+            <input type="text" id="word" name="word" required>
+            <button type="submit">Submit</button>
+        </form>
+
+        <div id="cipherSection" style="display:none;">
+            <p>Original Word: <span id="originalWord"></span></p>
+            <p>Shifted Word: <span id="shiftedWord"></span></p>
+            <form id="guessForm">
+                <label for="guess">Guess the shift value: </label>
+                <input type="number" id="guess" name="guess" required>
+                <button type="submit">Submit Guess</button>
+            </form>
+        </div>
+
+        <div id="result" style="display:none;">
+            <p id="resultMessage"></p>
+            <button onclick="window.location.reload();">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
